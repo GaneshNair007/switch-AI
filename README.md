@@ -15,6 +15,15 @@
 > [!IMPORTANT]
 > **Free-first agent runtime. Human-controlled actions.** Five custom Python agents use your configured Groq API key and the official Switch HTTP/SSE protocol. No Claude Code or Codex subscription is required. Provider quotas still apply. Agents cannot approve themselves, execute a release, or silently turn a recommendation into a GitHub write.
 
+> **Try Ship Court without API keys**
+>
+> Complete step 1 of [Run It Yourself](#run-it-yourself), then run the local simulation from the repository root. It stops for human authorization. That pause is the expected decision point.
+
+| Shell | Command |
+| --- | --- |
+| Windows PowerShell | `.\.venv\Scripts\python.exe -m server.local_courtroom_simulation` |
+| Bash | `.venv/bin/python -m server.local_courtroom_simulation` |
+
 <p align="center"><img src="assets/chapter-01.svg" alt="Chapter 01 — The Problem" width="100%"></p>
 
 ## The Problem
